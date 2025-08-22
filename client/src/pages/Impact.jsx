@@ -5,7 +5,7 @@ export default function Impact(){
     <main className="hero light">
       <section className="content">
         <h2>Our Impact</h2>
-        <p className="lead">Since inception, Basti Ki Pathshala has reached hundreds of children through community-based learning programs. We measure success by improved school attendance, confidence, and community participation.</p>
+        <p className="lead">Basti Ki Pathshala Foundation works to light the path to change — we measure success by improved school attendance, increased confidence, and active community participation.</p>
         <div className="impact-grid">
           <div className="impact-item">
             <strong>500+</strong>
@@ -31,6 +31,12 @@ export default function Impact(){
             <p>Local teachers adopt child-centred techniques that make classrooms more engaging.</p>
           </article>
         </section>
+
+        <div style={{marginTop:18}}>
+          <p>If you'd like to support our programmes, consider volunteering or donating — every contribution helps.</p>
+          <a className="cta" href="https://bastikipathshala.org/donate">Donate</a>
+          <a className="secondary" href="/apply" style={{marginLeft:12}}>Volunteer</a>
+        </div>
       </section>
     </main>
   )

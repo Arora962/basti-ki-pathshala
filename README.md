@@ -1,28 +1,41 @@
-# Basti Ki Pathshala — MERN Starter
+# Basti Ki Pathshala — MERN full-stack
 
-Lightweight MERN starter for the NGO **Basti Ki Pathshala**.
+This repository contains a simple, deployable MERN app created for the NGO "Basti Ki Pathshala". It includes a responsive React (Vite) frontend and an Express + Mongoose backend with an applicants API.
 
-Overview
-- Frontend: React (Vite) in `/client`
-- Backend: Node + Express + Mongoose in `/server`
+## Features
 
-Quick start (macOS, zsh):
+- Home, About, Our Impact pages
+- Volunteer / Intern registration form (POST /api/applicants)
+- Admin view listing applicants (GET /api/applicants)
+- Mobile responsive styles and improved UI
 
-1. Copy `.env.example` to `.env` in both `server` and `client` (if needed) and update values.
-2. Install dependencies for server and client:
+## Project structure
+
+- `client/` — React (Vite) frontend
+- `server/` — Express API with Mongoose models
+
+## Prerequisites
+
+- Node.js 18+ and npm
+- MongoDB (local or Atlas)
+
+## Quickstart (development)
+
+1. Copy environment example and update values as needed:
 
 ```bash
-# from project root
-npm run install:all
+cp .env.example .env
+# then edit .env to set MONGODB_URI and PORT if required
 ```
 
-3. Start development (runs server + client concurrently):
+2. Install dependencies and run both apps locally:
 
 ```bash
+npm run install:all
 npm run dev
 ```
 
-Open `http://localhost:5173` for the frontend. The backend runs on `http://localhost:5500` by default.
+Open the frontend at `http://localhost:5173` and the backend at the port you set in `.env`.
 
 ## How to run (dev)
 
@@ -42,8 +55,6 @@ Open `http://localhost:5173` for the frontend. The backend runs on `http://local
 - Intern/Volunteer Registration form — Done (`/apply` page, POST /api/applicants)
 - Admin view to see applicants — Done (`/admin` page, GET /api/applicants)
 - MERN stack scaffold — Done (client/server folders)
-
-Replace this README section with your GitHub/demo link once you push the project.
 
 Notes
 - The server exposes a basic applicants API at `/api/applicants`.
